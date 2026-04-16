@@ -84,7 +84,7 @@ diesel = { version = "2.1.0", features = [
 uuid = { version = "1.5.0", features = ["serde", "v4", "v5"] }
 serde_repr = "0.1"
 futures = "0.3.29"
-tokio = "1.38.0"
+tokio = "1.38.2"
 tokio-stream = "0.1.14"
 async-trait = "0.1.81"
 chrono = { version = "0.4.31", default-features = false, features = ["clock"] }
@@ -99,7 +99,7 @@ collab-importer = { version = "0.1" }
 yrs = "0.21.0"
 validator = { version = "0.18", features = ["derive"] }
 tokio-util = "0.7.11"
-zip = "2.2.0"
+zip = "2.3.0"
 dashmap = "6.0.1"
 
 # Please using the following command to update the revision id
